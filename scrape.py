@@ -20,7 +20,7 @@ from scrapers.mangadex import MangaDexScraper
 
 GITHUB_RAW_URL = "https://raw.githubusercontent.com/NahMee/Manhwa_Propigator/refs/heads/main/requests.json"
 GITHUB_API_URL = "https://api.github.com/repos/NahMee/Manhwa_Propigator/contents/output/comics.json"
-GITHUB_TOKEN = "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"
+GITHUB_TOKEN = "###"
 OUTPUT_DIR = Path("output")
 REQUESTS_FILE = OUTPUT_DIR / "requests.json"
 COMICS_FILE = OUTPUT_DIR / "comics.json"
